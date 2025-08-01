@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - In Memory of Mr. Courage Ametame</title>
+    <link rel="stylesheet" href="gallery-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="gallery-header">
+        <div class="header-content">
+            <h1>Memorial Gallery</h1>
+            <h2>Mr. Courage Ametame</h2>
+            <p>A Life Captured in Precious Moments</p>
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Memorial
+            </a>
+        </div>
+    </header>
+
+    <!-- Gallery Navigation -->
+    <nav class="gallery-nav">
+        <div class="nav-container">
+            <button class="nav-btn active" data-category="all">All Photos</button>
+            <button class="nav-btn" data-category="courage">Courage</button>
+            <button class="nav-btn" data-category="family">Family</button>
+            <button class="nav-btn" data-category="wife">Wife</button>
+            <button class="nav-btn" data-category="children">Children</button>
+            <button class="nav-btn" data-category="nephews">Nieces & Nephews</button>
+        </div>
+    </nav>
+
+    <!-- Main Gallery -->
+    <main class="gallery-main">
+        <!-- Gallery Grid -->
+        <section class="gallery-grid" id="galleryGrid">
+            <!-- Images will be loaded dynamically -->
+        </section>
+
+        <!-- Carousel Modal -->
+        <div class="carousel-modal" id="carouselModal">
+            <div class="carousel-container">
+                <button class="carousel-close" id="closeCarousel">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <button class="carousel-nav prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-content">
+                    <img src="" alt="" id="carouselImage">
+                    <div class="carousel-info">
+                        <h3 id="carouselCaption"></h3>
+                        <p id="carouselCategory"></p>
+                    </div>
+                </div>
+                
+                <button class="carousel-nav next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <!-- Carousel Indicators -->
+                <div class="carousel-indicators" id="carouselIndicators">
+                    <!-- Dots will be generated dynamically -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Gallery Statistics -->
+    <section class="gallery-stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number" id="totalPhotos">0</span>
+                <span class="stat-label">Total Photos</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="familyPhotos">0</span>
+                <span class="stat-label">Family Moments</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="memoriesPhotos">0</span>
+                <span class="stat-label">Precious Memories</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gallery-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 In Memory of Mr. Courage Ametame. Forever in our hearts.</p>
+            <div class="footer-credits">
+                <p>Gallery powered by <a href="https://www.raidtechsoftwares.com" target="_blank" rel="noopener noreferrer" class="credit-link">RAIDTECH SOFTWARE SOLUTIONS</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="gallery-script.js"></script>
+</body>
+</html>
